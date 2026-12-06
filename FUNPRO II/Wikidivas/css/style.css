@@ -1,3 +1,297 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+:root {
+    --fundo: #21131F;
+    --card: #352033;
+    --superficie: #51263E;
+    --vinho: #8F2858;
+    --rosa: #D65A91;
+    --lilas: #C3A0D6;
+    --texto: #F6EAF1;
+    --borda: #70445F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1, h2, h3 {
+    color: var(--rosa);
+}
+
+h1 {
+    background: linear-gradient(
+        90deg,
+        var(--vinho),
+        var(--rosa),
+        var(--vinho)
+    );
+
+    color: var(--texto);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    letter-spacing: 4px;
+    box-shadow: 0 5px 20px rgba(214, 90, 145, 0.2);
+}
+
+h2 {
+    margin: 30px 0 12px;
+    font-size: 26px;
+}
+
+h3 {
+    margin: 20px 0 10px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: var(--texto);
+}
+
+hr {
+    border: none;
+    border-top: 2px solid var(--borda);
+    margin: 30px 0;
+}
+
+/* ===== LINKS ===== */
+
+a {
+    color: var(--lilas);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: var(--rosa);
+    text-decoration: underline;
+}
+
+/* ===== LISTA DE ARTISTAS ===== */
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+li {
+    background-color: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+li:hover {
+    background-color: var(--superficie);
+    transform: translateY(-4px);
+}
+
+
+/* ===== IMAGENS ===== */
+
+body > img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 30px auto;
+}
+
+figure {
+    text-align: center;
+    margin: 25px;
+}
+
+figure img {
+    border-radius: 10px;
+    width: 150px;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #81516a;
+}
+
+/* ===== BOTÕES ===== */
+
+button {
+    background-color: #b73576;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #84234f;
+    transform: scale(1.04);
+}
+
+#mensagem {
+    color: #a52c69;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* ===== TABELA ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--card);
+    margin: 20px 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background-color: var(--vinho);
+    color: var(--texto);
+}
+
+td, th {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid var(--borda);
+}
+
+tr:nth-child(even) {
+    background-color: var(--superficie);
+}
+
+/* ===== FORMULÁRIO ===== */
+
+form {
+    background-color: white;
+    padding: 22px;
+    border-radius: 15px;
+    margin: 30px 0;
+    border: 1px solid #f0c1d6;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d99ab7;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #d76b9e;
+}
+
+#texto-contador {
+    text-align: right;
+    font-size: 13px;
+}
+
+/* ===== CONTAINER E RODAPÉ ===== */
+
+#container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    background-color: var(--card);
+    padding: 25px;
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+    margin-top: 40px;
+}
+
+#container div {
+    flex: 1;
+}
+
+#container h3 {
+    color: var(--rosa);
+}
+
+#rodape {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    color: var(--lilas);
+}
+
+/* ===== PÁGINAS DAS ARTISTAS ===== */
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 2px solid var(--borda);
+    background-color: var(--card);
+    border-radius: 12px;
+}
+
+.cabecalho h1 {
+    margin: 0;
+    box-shadow: none;
+    background: none;
+    color: var(--rosa);
+    padding: 0;
+}
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: var(--card);
+    padding: 25px;
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    margin-top: 25px;
+}
+
+.apresentacao img {
+    display: block;
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid var(--rosa);
+    box-shadow: 0 5px 15px rgba(214, 90, 145, 0.2);
+    flex-shrink: 0;
+}
+
+/* ===== EFEITOS DOS EMOJIS ===== */
+
 #efeitos {
     position: fixed;
     top: 0;
@@ -11,6 +305,7 @@
 
 #efeitos span {
     position: absolute;
+    font-size: 30px;
     animation: cair 3s linear forwards;
 }
 
@@ -23,5 +318,36 @@
     to {
         top: 100vh;
         opacity: 0;
+    }
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    ul {
+        grid-template-columns: 1fr;
+    }
+
+    #container {
+        flex-direction: column;
+    }
+
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    table {
+        font-size: 13px;
     }
 }
